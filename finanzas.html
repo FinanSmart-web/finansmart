@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mis Finanzas</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💰 Mis Finanzas</h1>
+
+<div class="stats">
+
+<div class="card">
+<h3>💵 Ingresos</h3>
+<p>S/0</p>
+</div>
+
+<div class="card">
+<h3>💸 Gastos</h3>
+<p>S/0</p>
+</div>
+
+<div class="card">
+<h3>💰 Ahorro</h3>
+<p>S/0</p>
+</div>
+
+<div class="card">
+<h3>📊 Balance</h3>
+<p>S/0</p>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>➕ Registrar Movimiento</h2>
+
+<form method="POST">
+
+<input type="text" name="categoria" placeholder="Categoría">
+
+<input type="number" name="monto" placeholder="Monto">
+
+<br><br>
+
+<button class="btn">Guardar</button>
+
+</form>
+
+</div>
+
+<div class="card">
+
+<h2>📅 Historial</h2>
+
+<p>🍔 Comida - S/20</p>
+<p>🚌 Transporte - S/15</p>
+<p>🎮 Ocio - S/30</p>
+
+</div>
+
+<a href="/">⬅ Volver</a>
+
+</div>
+
+</body>
+</html>
